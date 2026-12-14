@@ -282,7 +282,9 @@ function App() {
     return (
       <div className="login-page">
         <form className="login-card" onSubmit={login}>
-          <div className="brand-logo">CA</div>
+          <div className="brand-logo">
+            <img src="/colourful%20logo%20e.png" alt="Colourful Arts Logo" />
+          </div>
 
           <h1>COLOURFUL ARTS</h1>
           <p>Business Management System</p>
@@ -345,7 +347,9 @@ function App() {
       {/* SIDEBAR */}
       <aside className="sidebar">
         <div className="brand">
-          <div className="brand-logo">CA</div>
+          <div className="brand-logo">
+            <img src="/colourful%20logo%20e.png" alt="Colourful Arts Logo" />
+          </div>
           <div>
             <h2>COLOURFUL ARTS</h2>
             <small>BUSINESS MANAGER</small>
