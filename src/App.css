@@ -596,9 +596,23 @@ td button {
   padding: 8px 12px;
   border-radius: 6px;
 }
+.brand-logo {
+  width: 190px !important;
+  height: 100px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
 .brand-logo img {
-  width: 100%;
-  height: 100%;
+  width: 100% !important;
+  height: 100% !important;
   object-fit: contain;
   display: block;
+  background: transparent !important;
 }
