@@ -476,9 +476,34 @@ function App() {
                           ₹{Number(customer.opening_balance || 0).toLocaleString('en-IN')}
                         </td>
                         <td>
-                          <button onClick={() => editCustomer(customer)}>Edit</button>
-                          <button onClick={() => deleteCustomer(customer.id)}>Delete</button>
-                        </td>
+  <button
+    type="button"
+    onClick={() => {
+      const phoneNumber = String(customer.phone || '').replace(/\D/g, '')
+      if (!phoneNumber) {
+        alert('Customer phone number is missing.')
+        return
+      }
+
+      const mobile = phoneNumber.length === 10
+        ? '91' + phoneNumber
+        : phoneNumber
+
+      const message = `Hello ${customer.name}, greetings from Colourful Arts! How can we help you?`
+
+      window.open(
+        `https://wa.me/${mobile}?text=${encodeURIComponent(message)}`,
+        '_blank'
+      )
+    }}
+    style={{ background: '#25D366', color: '#fff' }}
+  >
+    WhatsApp
+  </button>
+
+  <button onClick={() => editCustomer(customer)}>Edit</button>
+  <button onClick={() => deleteCustomer(customer.id)}>Delete</button>
+</td>
                       </tr>
                     ))}
 
