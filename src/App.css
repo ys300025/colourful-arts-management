@@ -596,7 +596,7 @@ td button {
   padding: 8px 12px;
   border-radius: 6px;
 }
-..brand-logo {
+.brand-logo {
   width: 170px !important;
   height: 170px !important;
   background: #ffffff !important;
